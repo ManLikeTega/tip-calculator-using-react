@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-pink-300 h-[100vh] w-full flex justify-center items-center tracking-wider font-sans;
+}
